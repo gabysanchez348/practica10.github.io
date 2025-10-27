@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>Imagen Informacion</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+
+    <body>
+        <main id="tarjeta">
+            <div class="receta-item">
+                <img src="carlota.jpg" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+
+                <div id="info-pastel" class="info-receta">
+                    <div class="receta-contenido">
+                        <div class="contenido-dividido">
+                            <div class="receta-texto">
+                                <h1>Carlota de limon</h1>
+                                <h3>Ingredientes:</h3>
+                                <lu>
+                                    <li>1 paquete y medio de galletas Marías</li>
+                                    <li>1 lata de leche condensada</li>
+                                    <li>1 lata de leche evaporada</li>
+                                    <li>1/2 taza de jugo de limón</li>
+                                    <li>Opcional: 1/2 barra de queso crema para una consistencia más densa</li>
+                                    <li>Opcional: Ralladura de limón y rodajas para decorar </li>
+                                </lu>
+                                <h3>Procedimiento:</h3>
+                                <p>Exprime 8 limones y cuela el zumo. Mézclalo con 600 g de leche condensada y 550 g de leche evaporada hasta 
+                                    obtener una crema homogénea. En un molde cuadrado, coloca una capa de galletas maría (unas 9 por capa) y 
+                                    cúbrela con parte de la crema. Repite el proceso hasta tener 4 capas, terminando con crema arriba. Refrigera 
+                                    de un día para otro para que las galletas se ablanden. Decora con rodajas de limón y galletas trituradas. 
+                                    Sirve muy fría o incluso como tarta helada si se congela.
+                                </p>
+                            </div>
+                            <div class="receta-imagen">
+                                <img src="carlota.jpg">
+                            </div>
+                        </div>
+
+                        <button class="boton-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script src="ejecucion.js"></script>
+    </body>
+</html>
